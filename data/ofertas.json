@@ -1,25 +1,61 @@
 {
-  "atualizadoEm": "2026-11-26",
+  "atualizadoEm": "2026-12-02",
   "ofertas": [
     {
-      "id": "ar-condicionado-split-midea-lite-invt-12000-btus-frio-220v",
-      "titulo": "Ar Condicionado Split Midea Lite Invt 12000 Btus Frio 220v",
-      "marca": "Midea",
+      "id": "ar-condicionado-12000-btus-hw-invert-tcl-frio-breezein-220v-",
+      "titulo": "Ar Condicionado 12000 Btus Hw Invert Tcl Frio Breezein 220v Branco",
+      "marca": "TCL",
       "tipo": "Split Inverter",
       "btus": 12000,
       "voltagem": "220V",
-      "preco": 1975.05,
+      "preco": 2210,
       "precoOriginal": 2399,
-      "parcelas": "10x  R$ 207,90",
+      "parcelas": "10x  R$ 232 , 70",
       "loja": "Mercado Livre",
-      "link": "https://meli.la/193XfzR",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_978764-MLB119695464012_112026-F-ar-condicionado-split-midea-lite-invt-12000-btus-frio-220v.webp",
+      "link": "https://meli.la/1RQTnxG",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_996703-MLA117747679667_092026-F.webp",
+      "descricao": "Capacidade de 12000 BTUs: ideal para climatização eficiente de ambientes de pequeno e médio porte;\nTecnologia Inverter: proporciona maior eficiência energética e temperatura mais estável;"
+    },
+    {
+      "id": "ar-condicionado-split-zen-agratto-12000-btus-frio-220v",
+      "titulo": "Ar Condicionado Split Zen Agratto 12000 Btus Frio 220v",
+      "marca": "Agratto",
+      "tipo": "Split Inverter",
+      "btus": 12000,
+      "voltagem": "220V",
+      "preco": 1961,
+      "precoOriginal": 2129,
+      "parcelas": "10x  R$ 206,51",
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/1hUYFZo",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_690781-MLB106957076502_022026-F-ar-condicionado-split-zen-agratto-12000-btus-frio-220v.webp",
       "tags": [
         "Ar e Ventilação",
         "Ares Condicionados",
-        "Inverter"
+        "Ar Condicionado",
+        "Agratto"
       ],
-      "descricao": "Ar-Condicionado Split 12.000 BTUs Inverter Lite Frio Midea - Tecnologia Inverter com Brisa Indireta e função Siga-me para uma climatização eficiente e confortável"
+      "descricao": "Novo Ar-condicionado Agratto 2026: Tecnologia ZEN e KYN Inverter A Agratto apresenta sua nova linha de Splits 100% Inverter 2026, projetada para oferecer o máximo em economia, sustentabilidade e conforto térmico."
+    },
+    {
+      "id": "ar-condicionado-12000-btus-lg-dual-inverter-ia-frio-branco",
+      "titulo": "Ar Condicionado 12000 Btus LG Dual Inverter IA Frio Branco",
+      "marca": "LG",
+      "tipo": "Split Inverter",
+      "btus": 12000,
+      "voltagem": "220V",
+      "preco": 2423,
+      "parcelas": "10x de 255,11",
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/2twmLre",
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_938482-MLA118557342765_102026-F.webp",
+      "destaque": true,
+      "tags": [
+        "Ar e Ventilação",
+        "Ares Condicionados",
+        "LG"
+      ],
+      "descricao": "O Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio oferece conforto térmico, eficiência e tecnologia para climatizar ambientes com alto desempenho. Equipado com AI - Inteligência Artificial, o aparelho analisa as condições de uso e ajusta automaticamente o funcionamento para proporcionar uma experiência mais confortável, mantendo a temperatura adequada de forma prática e inteligente. Seu design compacto facilita a integração com diferentes estilos de ambientes, unindo funcionalidade e elegância."
     },
     {
       "id": "agratto-lcst18f-02i-18000",
