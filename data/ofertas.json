@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02",
+  "atualizadoEm": "2026-12-03",
   "ofertas": [
     {
       "id": "ar-condicionado-12000-btus-hw-invert-tcl-frio-breezein-220v-",
@@ -8,9 +8,9 @@
       "tipo": "Split Inverter",
       "btus": 12000,
       "voltagem": "220V",
-      "preco": 2210,
-      "precoOriginal": 2399,
-      "parcelas": "10x  R$ 232 , 70",
+      "preco": 2374,
+      "precoOriginal": 2499,
+      "parcelas": "10x  R$ 249,90",
       "loja": "Mercado Livre",
       "link": "https://meli.la/1RQTnxG",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_996703-MLA117747679667_092026-F.webp",
@@ -23,9 +23,9 @@
       "tipo": "Split Inverter",
       "btus": 12000,
       "voltagem": "220V",
-      "preco": 1961,
+      "preco": 2022,
       "precoOriginal": 2129,
-      "parcelas": "10x  R$ 206,51",
+      "parcelas": "10x  R$ 212,90",
       "loja": "Mercado Livre",
       "link": "https://meli.la/1hUYFZo",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_690781-MLB106957076502_022026-F-ar-condicionado-split-zen-agratto-12000-btus-frio-220v.webp",
@@ -44,11 +44,10 @@
       "tipo": "Split Inverter",
       "btus": 12000,
       "voltagem": "220V",
-      "preco": 2423,
-      "precoOriginal": 3599,
-      "parcelas": "10x de 255,11",
+      "preco": 2479,
+      "precoOriginal": 2769,
       "loja": "Mercado Livre",
-      "link": "https://meli.la/2twmLre",
+      "link": "https://meli.la/2a6otsA",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_938482-MLA118557342765_102026-F.webp",
       "destaque": true,
       "tags": [
@@ -59,19 +58,19 @@
       "descricao": "O Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio oferece conforto térmico, eficiência e tecnologia para climatizar ambientes com alto desempenho. Equipado com AI - Inteligência Artificial, o aparelho analisa as condições de uso e ajusta automaticamente o funcionamento para proporcionar uma experiência mais confortável, mantendo a temperatura adequada de forma prática e inteligente. Seu design compacto facilita a integração com diferentes estilos de ambientes, unindo funcionalidade e elegância."
     },
     {
-      "id": "agratto-lcst18f-02i-18000",
+      "id": "ar-condicionado-hw-inverter-agratto-lcst18f-02i-18000-btus-f",
       "titulo": "Ar Condicionado HW Inverter Agratto LCST18F-02I 18000 Btus Frio",
       "marca": "Agratto",
       "tipo": "Split Inverter",
       "btus": 18000,
       "voltagem": "220V",
-      "preco": 3466.13,
-      "precoOriginal": 4800,
-      "parcelas": "12x de R$ 333,15",
-      "loja": "Mercado Livre (LCG Eletro, loja oficial)",
+      "preco": 2764,
+      "precoOriginal": 3104,
+      "parcelas": "10x  R$ 290,99",
+      "loja": "Mercado Livre",
       "link": "https://meli.la/1Jm2K2Q",
       "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_787335-MLA99457412316_112025-F.webp",
-      "selo": "Mais vendido",
+      "selo": "Frete Grátis",
       "destaque": true,
       "tags": [
         "Inverter",
@@ -80,27 +79,6 @@
         "Loja oficial"
       ],
       "descricao": "Split hi-wall inverter de 18.000 BTUs, só frio, com função desumidificação. Vendido pela loja oficial LCG Eletro, com devolução grátis em até 30 dias e nota 4,9 em mais de 460 avaliações."
-    },
-    {
-      "id": "midea-ai-airvolution-18000",
-      "titulo": "Ar Condicionado Split Midea AI Airvolution 18.000 BTUs Frio",
-      "marca": "Midea",
-      "tipo": "Split Inverter",
-      "btus": 18000,
-      "voltagem": "220V",
-      "preco": 3191.05,
-      "precoOriginal": 3359,
-      "parcelas": "R$ 3.359 em outros meios de pagamento",
-      "loja": "Mercado Livre",
-      "link": "https://meli.la/1RPVT2N",
-      "imagem": "https://http2.mlstatic.com/D_NQ_NP_2X_658307-MLA120148293886_112026-F.webp",
-      "selo": "5% OFF no Pix",
-      "tags": [
-        "Inverter",
-        "Só frio",
-        "Preço no Pix"
-      ],
-      "descricao": "Split de 18.000 BTUs, só frio, da linha AI Airvolution da Midea. O preço de R$ 3.191,05 vale para pagamento no Pix; nos demais meios, o valor é R$ 3.359."
     }
   ]
 }
